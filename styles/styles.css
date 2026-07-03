@@ -15,5 +15,10 @@ main article {
 main article img {
   max-width: 300px;
 }
+main article > section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
 
 /*# sourceMappingURL=styles.css.map */

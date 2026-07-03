@@ -18,6 +18,13 @@ main {
     img {
       max-width: 300px;
     }
+
+    > section {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
   }
 
 }
