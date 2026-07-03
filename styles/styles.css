@@ -19,6 +19,22 @@ main article > section {
   display: flex;
   flex-direction: column;
   gap: 2rem;
+  padding: 2rem;
+}
+
+article .head-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+article .price-section {
+  display: flex;
+  gap: 1rem;
+}
+article .add-to-cart-section {
+  display: flex;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
 }
 
 /*# sourceMappingURL=styles.css.map */
