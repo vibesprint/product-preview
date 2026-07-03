@@ -47,9 +47,13 @@ Users should be able to:
 
 Sass was the new thing that I tried and learned in this project. Learning how and where to use the variables, mixins and partials and other stuffs is the main thing and something which one will keep learning as they proceed in their journey.
 
+Working with `<picture>` element was new to me. Learned how it enables to load different images based on different screen
+widths.
+
 ### Continued development
 
-Need to continuously focus on the organization of CSS code to make it more manageable as the project size grows.
+Need to continuously focus on the organization of CSS code to make it more manageable as the project size grows. Also I would
+like to focus on accessibility and performance.
 
 ### Useful resources
 
