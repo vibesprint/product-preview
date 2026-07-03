@@ -101,6 +101,9 @@ article {
     align-items: center;
     padding: 1rem 2rem;
     border-radius: 0.5rem;
+    transition: background-color 0.5s;
+    border: 0px;
+    box-shadow: 0px 0px;
 
     > div {
       display: flex;
@@ -116,6 +119,10 @@ article {
       color: colors.$white;
     }
 
+    &:hover, &:focus {
+      background-color: colors.$green-700;
+      cursor: pointer;
+    }
   }
 
 }
