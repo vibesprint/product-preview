@@ -1,4 +1,5 @@
 @use 'colors';
+@use 'fonts';
 
 
 body, p, h1, h2 {
@@ -14,9 +15,12 @@ main {
 
   article {
     display: flex;
+    border-radius: 0.5rem;
+    background-color: colors.$white;
 
     img {
       max-width: 300px;
+      border-radius: 0.5rem 0rem 0rem 0.5rem;
     }
 
     > section {
@@ -37,17 +41,64 @@ article {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
+    max-width: 236px;
+
+    > .tag {
+      @include fonts.text-preset-4;
+      color: colors.$grey;
+      text-transform: uppercase;
+    }
+
+    > .body-copy {
+      @include fonts.text-preset-3;
+      color: colors.$grey;
+    }
+
+    > h1 {
+      @include fonts.text-preset-1;
+      color: colors.$black;
+    }
   }
 
   .price-section {
     display: flex;
     gap: 1rem;
+    align-items: center;
+
+    .new-price {
+      @include fonts.text-preset-1;
+      color: colors.$green-500;
+    }
+
+    .old-price {
+      @include fonts.text-preset-5;
+      color: colors.$grey;
+      text-decoration: line-through colors.$grey solid;
+    }
   }
 
   .add-to-cart-section {
+    background-color: colors.$green-500;
     display: flex;
-    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
     padding: 1rem 2rem;
+    border-radius: 0.5rem;
+
+    > div {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    & > div > p {
+      @include fonts.text-preset-2;
+      color: colors.$white;
+    }
+
+    & > div > img {
+      color: colors.$white;
+    }
+
   }
 
 }

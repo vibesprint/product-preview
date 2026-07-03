@@ -11,9 +11,12 @@ main {
 }
 main article {
   display: flex;
+  border-radius: 0.5rem;
+  background-color: #FFFFFF;
 }
 main article img {
   max-width: 300px;
+  border-radius: 0.5rem 0rem 0rem 0.5rem;
 }
 main article > section {
   display: flex;
@@ -26,15 +29,77 @@ article .head-section {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  max-width: 236px;
+}
+article .head-section > .tag {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 0.75rem;
+  line-height: 120%;
+  letter-spacing: 5px;
+  color: #6C7289;
+  text-transform: uppercase;
+}
+article .head-section > .body-copy {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 0.875rem;
+  line-height: 160%;
+  letter-spacing: 0px;
+  color: #6C7289;
+}
+article .head-section > h1 {
+  font-family: "Fraunces", sans-serif;
+  font-weight: 800;
+  font-size: 2rem;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #1C232B;
 }
 article .price-section {
   display: flex;
   gap: 1rem;
+  align-items: center;
+}
+article .price-section .new-price {
+  font-family: "Fraunces", sans-serif;
+  font-weight: 800;
+  font-size: 2rem;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #3D8168;
+}
+article .price-section .old-price {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 0.8125rem;
+  line-height: 120%;
+  letter-spacing: 0px;
+  color: #6C7289;
+  text-decoration: line-through #6C7289 solid;
 }
 article .add-to-cart-section {
+  background-color: #3D8168;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+}
+article .add-to-cart-section > div {
   display: flex;
   gap: 0.5rem;
-  padding: 1rem 2rem;
+}
+article .add-to-cart-section > div > p {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  font-size: 0.875rem;
+  line-height: 110%;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+}
+article .add-to-cart-section > div > img {
+  color: #FFFFFF;
 }
 
 /*# sourceMappingURL=styles.css.map */
