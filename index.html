@@ -18,7 +18,16 @@
     <main >
     <article >
 
-        <img src="./images/image-product-desktop.jpg" alt="Product image" />
+        <picture>
+          <source
+            media="(max-width: 576px)"
+            srcset="./images/image-product-mobile.jpg"
+          >
+          <img
+            src="./images/image-product-desktop.jpg"
+            alt="Product image"
+          >
+        </picture>
 
         <section >
 

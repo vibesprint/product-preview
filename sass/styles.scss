@@ -18,7 +18,7 @@ main {
     border-radius: 0.5rem;
     background-color: colors.$white;
 
-    > img {
+    > picture > img {
       max-width: 300px;
       border-radius: 0.5rem 0rem 0rem 0.5rem;
     }
@@ -39,7 +39,7 @@ main {
       flex-direction: column;
       gap: 0px;
 
-      > img {
+      > picture > img {
         max-height: 342px;
         max-width: auto;
         object-fit: cover;

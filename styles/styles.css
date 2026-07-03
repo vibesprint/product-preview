@@ -14,7 +14,7 @@ main article {
   border-radius: 0.5rem;
   background-color: #FFFFFF;
 }
-main article > img {
+main article > picture > img {
   max-width: 300px;
   border-radius: 0.5rem 0rem 0rem 0.5rem;
 }
@@ -30,7 +30,7 @@ main article > section {
     flex-direction: column;
     gap: 0px;
   }
-  main article > img {
+  main article > picture > img {
     max-height: 342px;
     max-width: auto;
     object-fit: cover;
