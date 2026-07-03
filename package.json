@@ -1,0 +1,23 @@
+{
+  "name": "product-preview",
+  "version": "1.0.0",
+  "description": "This is a solution to the [Product preview card component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/product-preview-card-component-GO7UmttRfa). Frontend Mentor challenges help you improve your coding skills by building realistic projects.",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass ./sass:./styles"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vibesprint/product-preview.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vibesprint/product-preview/issues"
+  },
+  "homepage": "https://github.com/vibesprint/product-preview#readme",
+  "devDependencies": {
+    "sass": "^1.101.0"
+  }
+}
