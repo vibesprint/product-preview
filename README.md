@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [https://github.com/vibesprint/recipe-page](https://github.com/vibesprint/recipe-page)
-- Live Site URL: [https://vibesprint.github.io/recipe-page](https://vibesprint.github.io/recipe-page)
+- Solution URL: [https://github.com/vibesprint/product-preview](https://github.com/vibesprint/product-preview)
+- Live Site URL: [https://vibesprint.github.io/product-preview](https://vibesprint.github.io/product-preview)
 
 ## My process
 
