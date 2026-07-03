@@ -24,7 +24,7 @@ main article > section {
   gap: 2rem;
   padding: 2rem;
 }
-@media (max-width: 768px) {
+@media (max-width: 576px) {
   main article {
     display: flex;
     flex-direction: column;
