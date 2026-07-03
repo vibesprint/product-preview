@@ -1,0 +1,19 @@
+body, p, h1, h2 {
+  margin: 0px;
+}
+
+main {
+  background-color: #F2EAE2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+main article {
+  display: flex;
+}
+main article img {
+  max-width: 300px;
+}
+
+/*# sourceMappingURL=styles.css.map */

@@ -1,0 +1,23 @@
+@use 'colors';
+
+
+body, p, h1, h2 {
+  margin: 0px;
+}
+
+main {
+  background-color: colors.$cream;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  article {
+    display: flex;
+
+    img {
+      max-width: 300px;
+    }
+  }
+
+}
